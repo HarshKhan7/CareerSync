@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify Your Email - CareerSync</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f8fafc;
+            font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            color: #0f172a;
+        }
+        .wrapper {
+            width: 100%;
+            background: #f8fafc;
+            padding: 24px 12px;
+        }
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+        }
+        .header {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            padding: 32px 28px;
+            color: #ffffff;
+        }
+        .brand {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+        }
+        .subtitle {
+            margin: 8px 0 0;
+            color: #dbeafe;
+            font-size: 14px;
+        }
+        .content {
+            padding: 28px;
+        }
+        .title {
+            margin: 0 0 12px;
+            font-size: 22px;
+            color: #0f172a;
+        }
+        p {
+            margin: 0 0 14px;
+            line-height: 1.65;
+            color: #334155;
+            font-size: 15px;
+        }
+        .code-box {
+            margin: 20px 0;
+            padding: 16px;
+            text-align: center;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 12px;
+        }
+        .code-label {
+            margin: 0 0 8px;
+            font-size: 12px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+        .code {
+            margin: 0;
+            font-size: 34px;
+            letter-spacing: 6px;
+            font-weight: 800;
+            color: #1e40af;
+        }
+        .button-wrap {
+            margin: 22px 0;
+            text-align: center;
+        }
+        .button {
+            display: inline-block;
+            background: #1e40af;
+            color: #ffffff !important;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 12px 24px;
+            border-radius: 10px;
+        }
+        .meta {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #475569;
+        }
+        .notice {
+            margin-top: 20px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 12px;
+            color: #475569;
+            font-size: 13px;
+            line-height: 1.55;
+        }
+        .footer {
+            border-top: 1px solid #e2e8f0;
+            padding: 16px 24px 20px;
+            color: #64748b;
+            text-align: center;
+            font-size: 12px;
+            background: #f8fafc;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+      <div class="container">
+        <div class="header">
+            <h1 class="brand">CareerSync</h1>
+            <p class="subtitle">Account Security and Verification</p>
+        </div>
+        <div class="content">
+            <h2 class="title">Verify Your Email Address</h2>
+            <p>Hi {{#if fullName}}{{fullName}}{{else}}{{userName}}{{/if}},</p>
+            <p>Thanks for joining CareerSync. Please confirm your email to activate your account and start using the platform securely.</p>
+
+            <div class="code-box">
+                <p class="code-label">Verification Code</p>
+                <p class="code">{{verificationCode}}</p>
+            </div>
+
+            <p class="meta">This code expires in {{expiryHours}} hours.</p>
+            <p class="notice">
+                If you did not create a CareerSync account, you can safely ignore this email.
+            </p>
+        </div>
+        <div class="footer">
+            <p>© {{#if year}}{{year}}{{else}}2026{{/if}} CareerSync. All rights reserved.</p>
+            <p>This is an automated email. Please do not reply to this message.</p>
+        </div>
+      </div>
+    </div>
+</body>
+</html>
